@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Fernet Branca",
+    "categoria": "Bebidas",
+    "detalle": "Aperitivo Fernet Branca 750cc",
+    "precio": 12000,
+    "img": "https://res.cloudinary.com/duonotjwi/image/upload/v1759883015/fernet_ygr7ic.jpg"
+  },
+
+  {
+    "id": 2,
+    "nombre": "Malibú",
+    "categoria": "Bebidas",
+    "detalle": "Ron Malibu con licor de coco importado botella de 750ml",
+    "precio": 15000,
+    "img": "https://res.cloudinary.com/duonotjwi/image/upload/v1759530778/malibu-ok1-1ac1f261dfa4cac88016196300048999-640-0_sp3q4r.webp"
+    
+  },
+
+  {
+    "id": 3,
+    "nombre": "Bacardí Oro",
+    "categoria": "Bebidas",
+    "detalle": "Ron Bacardi Carta Oro Dorada 750ml",
+    "precio": 18000,
+    "img": "https://res.cloudinary.com/duonotjwi/image/upload/v1759531256/848103-800-600_njeyza.webp"
+  },
+
+  {
+    "id": 4,
+    "nombre": "Cerveza Corona",
+    "categoria": "Bebidas",
+    "detalle": "Cerveza Corona Rubia Botella 710ml",
+    "precio": 3000,
+    "img": "https://res.cloudinary.com/duonotjwi/image/upload/v1759531418/img_7784-1024x10241-0a2ba5ea767e775a0815882026581912-1024-1024_efpfle.webp"
+  }
+]
